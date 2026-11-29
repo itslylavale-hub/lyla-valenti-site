@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lyla Valenti Football News — an independent digital project turning selected football transfer updates into concise English-language video briefings.">
+  <meta name="theme-color" content="#10131b">
+  <title>Lyla Valenti — Football News</title>
+  <style>
+    :root {
+      --bg: #10131b; --panel: #171c27; --panel2: #1d2431;
+      --ink: #f5f2ed; --muted: #aeb6c5; --line: rgba(255,255,255,.12);
+      --gold: #e5c58b; --pink: #dba4b5; --mint: #9dc9bc;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--ink); background:
+        radial-gradient(ellipse at 85% 4%, rgba(219,164,181,.13), transparent 34rem),
+        radial-gradient(ellipse at 5% 45%, rgba(157,201,188,.10), transparent 30rem),
+        var(--bg);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1120px, calc(100% - 44px)); margin: 0 auto; }
+    header { padding: 25px 0; border-bottom: 1px solid var(--line); }
+    .nav { display:flex; justify-content:space-between; align-items:center; gap:20px; }
+    .brand { font-size: .92rem; letter-spacing:.16em; text-transform:uppercase; font-weight:750; }
+    .brand span { color:var(--gold); }
+    nav { display:flex; gap:25px; flex-wrap:wrap; }
+    nav a { color:var(--muted); text-decoration:none; font-size:.9rem; }
+    nav a:hover { color:var(--ink); }
+    .hero { padding: 105px 0 85px; display:grid; grid-template-columns:1.3fr .7fr; gap:60px; align-items:center; }
+    .eyebrow { color:var(--gold); letter-spacing:.2em; text-transform:uppercase; font-size:.72rem; font-weight:800; }
+    h1 { font-size:clamp(3.1rem, 8vw, 6.4rem); line-height:.98; letter-spacing:-.065em; margin:20px 0 25px; max-width:800px; }
+    h1 em { color:var(--pink); font-style:normal; }
+    .lead { color:var(--muted); font-size:clamp(1.05rem, 2vw, 1.25rem); max-width:650px; }
+    .hero-card { min-height:360px; border:1px solid var(--line); border-radius:28px; padding:28px; background:linear-gradient(145deg,rgba(229,197,139,.14),rgba(219,164,181,.08) 48%,rgba(157,201,188,.10)); display:flex; flex-direction:column; justify-content:space-between; position:relative; overflow:hidden; }
+    .hero-card:before { content:"LV"; position:absolute; right:-12px; bottom:-78px; font-size:18rem; line-height:1; font-weight:900; letter-spacing:-.12em; color:rgba(255,255,255,.045); }
+    .monogram { width:66px;height:66px;border:1px solid rgba(229,197,139,.7);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-family:Georgia,serif;font-size:1.4rem; }
+    .card-caption { position:relative; z-index:1; }
+    .card-caption strong { display:block;font-size:1.45rem;letter-spacing:-.03em; }
+    .card-caption small { color:var(--muted); }
+    .pill { display:inline-flex; border:1px solid var(--line); border-radius:99px; padding:7px 12px; color:var(--muted); font-size:.76rem; margin:5px 5px 0 0; }
+    section { padding:70px 0; border-top:1px solid var(--line); }
+    .section-head { max-width:700px; margin-bottom:35px; }
+    h2 { font-size:clamp(2rem,4vw,3.2rem); letter-spacing:-.05em; line-height:1.08; margin:12px 0 15px; }
+    .section-head p, .body-copy { color:var(--muted); }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .tile { background:rgba(23,28,39,.78); border:1px solid var(--line); border-radius:20px; padding:25px; }
+    .tile .num { color:var(--gold); font-size:.78rem; letter-spacing:.16em; font-weight:800; }
+    .tile h3 { font-size:1.2rem; margin:14px 0 8px; }
+    .tile p { color:var(--muted); margin:0; font-size:.95rem; }
+    .leagues { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+    .league { padding:10px 15px; border-radius:12px; background:var(--panel); border:1px solid var(--line); color:#e8e5df; font-size:.9rem; }
+    .note { border-left:2px solid var(--gold); padding:5px 0 5px 20px; color:var(--muted); max-width:850px; }
+    footer { padding:30px 0 45px; color:var(--muted); font-size:.85rem; display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; }
+    @media(max-width:760px) {
+      .hero { grid-template-columns:1fr; padding:75px 0 60px; gap:35px; }
+      .hero-card { min-height:260px; }
+      .grid { grid-template-columns:1fr; }
+      nav { gap:13px; }
+      .nav { align-items:flex-start; flex-direction:column; }
+      section { padding:55px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <div class="brand">Lyla <span>Valenti</span></div>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#project">The project</a>
+        <a href="#coverage">Coverage</a>
+        <a href="#editorial">Editorial approach</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <div>
+        <div class="eyebrow">Digital presenter · Football news</div>
+        <h1>Football moves.<br><em>Stay in the story.</em></h1>
+        <p class="lead">Lyla Valenti is the virtual presenter behind a digital football-news project focused on transfer-market developments, concise reporting and short-form video.</p>
+        <div style="margin-top:25px">
+          <span class="pill">English-language updates</span>
+          <span class="pill">Transfer market</span>
+          <span class="pill">YouTube Shorts</span>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="Lyla Valenti project identity">
+        <div class="monogram">LV</div>
+        <div class="card-caption">
+          <strong>Lyla Valenti</strong>
+          <small>Virtual presenter · Football News</small>
+        </div>
+      </aside>
+    </div>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">01 / About Lyla</div>
+          <h2>A digital voice for the football conversation.</h2>
+          <p>Lyla Valenti is a virtual media character created to present football stories in a clear, accessible and contemporary format. She is the on-screen host and editorial identity of this independent digital project.</p>
+        </div>
+        <p class="note">Lyla is a fictional, AI-assisted virtual character. She is not a real-world sports journalist and does not represent any football club, league, player, agent or news publisher.</p>
+      </div>
+    </section>
+
+    <section id="project">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">02 / The project</div>
+          <h2>From selected updates to short video briefings.</h2>
+          <p>Lyla Football News Automation is an independent workflow that collects football transfer-market updates from selected sources, filters and ranks relevant items, and prepares concise English-language video editions for YouTube Shorts.</p>
+        </div>
+        <div class="grid">
+          <article class="tile">
+            <div class="num">01 — COLLECT</div>
+            <h3>Monitor selected sources</h3>
+            <p>Messages and updates from selected football-news sources are gathered for editorial review and processing.</p>
+          </article>
+          <article class="tile">
+            <div class="num">02 — PRIORITISE</div>
+            <h3>Rank the stories</h3>
+            <p>Relevant items are filtered and ranked so each edition can focus on a small selection of current transfer stories.</p>
+          </article>
+          <article class="tile">
+            <div class="num">03 — PUBLISH</div>
+            <h3>Create short editions</h3>
+            <p>The selected stories are assembled into concise vertical videos, with Lyla introducing the edition and the news presented in a compact format.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="coverage">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">03 / Coverage</div>
+          <h2>Focused on the European game.</h2>
+          <p>The project's editorial scope covers the following major leagues and UEFA club competitions:</p>
+        </div>
+        <div class="leagues">
+          <span class="league">Premier League</span>
+          <span class="league">La Liga</span>
+          <span class="league">Serie A</span>
+          <span class="league">Bundesliga</span>
+          <span class="league">Ligue 1</span>
+          <span class="league">Eredivisie</span>
+          <span class="league">Champions League</span>
+          <span class="league">Europa League</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="editorial">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">04 / Editorial approach</div>
+          <h2>Concise updates, with context.</h2>
+          <p>The project aims to make transfer-market developments easier to follow through brief, structured updates. Stories are selected and prioritised by the workflow; information may change as negotiations develop, and reports should be understood in the context of their cited sources.</p>
+        </div>
+        <p class="note">This is an independent editorial and automation project. References to clubs, competitions, players and publishers are made for news and informational purposes only. The project is not affiliated with or endorsed by the organisations mentioned.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>© <span id="year"></span> Lyla Valenti · Football News</span>
+    <span>Independent digital project · Virtual presenter</span>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
